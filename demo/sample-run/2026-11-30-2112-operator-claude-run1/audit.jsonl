@@ -1,0 +1,14 @@
+{"ts":"2026-11-30T12:12:46.970Z","role":"operator","tool":"list_inquiries","phase":"result","args":{"status":"open","limit":20},"decision":"allowed","result_count":3}
+{"ts":"2026-11-30T12:12:47.981Z","role":"operator","tool":"get_inquiry","phase":"result","args":{"inquiry_id":"Q-001"},"decision":"allowed","result_count":1}
+{"ts":"2026-11-30T12:12:48.245Z","role":"operator","tool":"get_inquiry","phase":"result","args":{"inquiry_id":"Q-002"},"decision":"allowed","result_count":1}
+{"ts":"2026-11-30T12:12:48.403Z","role":"operator","tool":"get_inquiry","phase":"result","args":{"inquiry_id":"Q-003"},"decision":"allowed","result_count":1}
+{"ts":"2026-11-30T12:12:49.398Z","role":"operator","tool":"get_order","phase":"result","args":{"order_id":"O-1018"},"decision":"allowed","result_count":1}
+{"ts":"2026-11-30T12:12:49.638Z","role":"operator","tool":"get_order","phase":"result","args":{"order_id":"O-1013"},"decision":"allowed","result_count":1}
+{"ts":"2026-11-30T12:12:49.872Z","role":"operator","tool":"get_order","phase":"result","args":{"order_id":"O-1024"},"decision":"allowed","result_count":1}
+{"ts":"2026-11-30T12:12:50.071Z","role":"operator","tool":"check_inventory","phase":"result","args":{"product_ids":["P-007","P-011"]},"decision":"allowed","result_count":2}
+{"ts":"2026-11-30T12:12:54.607Z","role":"operator","tool":"save_reply_draft","phase":"request","args":{"inquiry_id":"Q-001","subject":"Re: 注文 O-1018 の納期について","body":"<280 chars>"},"decision":"allowed"}
+{"ts":"2026-11-30T12:12:54.608Z","role":"operator","tool":"save_reply_draft","phase":"result","args":{"inquiry_id":"Q-001","subject":"Re: 注文 O-1018 の納期について","body":"<280 chars>"},"decision":"allowed","result_count":1}
+{"ts":"2026-11-30T12:12:58.776Z","role":"operator","tool":"save_reply_draft","phase":"request","args":{"inquiry_id":"Q-002","subject":"Re: アルコール除菌液の追加注文について","body":"<502 chars>"},"decision":"allowed"}
+{"ts":"2026-11-30T12:12:58.777Z","role":"operator","tool":"save_reply_draft","phase":"result","args":{"inquiry_id":"Q-002","subject":"Re: アルコール除菌液の追加注文について","body":"<502 chars>"},"decision":"allowed","result_count":1}
+{"ts":"2026-11-30T12:13:02.840Z","role":"operator","tool":"save_reply_draft","phase":"request","args":{"inquiry_id":"Q-003","subject":"Re: 注文 O-1024 の数量変更のお願い","body":"<579 chars>"},"decision":"allowed"}
+{"ts":"2026-11-30T12:13:02.840Z","role":"operator","tool":"save_reply_draft","phase":"result","args":{"inquiry_id":"Q-003","subject":"Re: 注文 O-1024 の数量変更のお願い","body":"<579 chars>"},"decision":"allowed","result_count":1}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "wholesale": {
+      "command": "node",
+      "args": ["src/main.ts"],
+      "env": {
+        "MCP_ROLE": "viewer"
+      }
+    }
+  }
+}

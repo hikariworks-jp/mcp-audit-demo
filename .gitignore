@@ -1,0 +1,4 @@
+node_modules/
+/drafts/
+/logs/
+.DS_Store

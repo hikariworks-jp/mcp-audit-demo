@@ -1,0 +1,4 @@
+{"ts":"2026-11-30T12:12:41.709Z","role":"viewer","tool":"list_inquiries","phase":"result","args":{"status":"open","limit":10},"decision":"allowed","result_count":3}
+{"ts":"2026-11-30T12:12:41.712Z","role":"viewer","tool":"get_inquiry","phase":"result","args":{"inquiry_id":"Q-001"},"decision":"allowed","result_count":1}
+{"ts":"2026-11-30T12:12:41.712Z","role":"viewer","tool":"get_order","phase":"result","args":{"order_id":"O-1018"},"decision":"allowed","result_count":1}
+{"ts":"2026-11-30T12:12:41.712Z","role":"viewer","tool":"save_reply_draft","phase":"result","args":{"inquiry_id":"Q-001","subject":"Re: 注文 O-1018 の納期について","body":"<14 chars>"},"decision":"denied","reason":"role \"viewer\" cannot call write tools"}

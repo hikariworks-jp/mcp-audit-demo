@@ -1,0 +1,71 @@
+# scripted run (no LLM) role=viewer date=2026-11-30
+
+tools/list -> list_inquiries, get_inquiry, search_orders, get_order, check_inventory
+
+$ list_inquiries {}
+{
+  "items": [
+    {
+      "id": "Q-003",
+      "received_at": "2026-11-30T08:05:00+09:00",
+      "customer_id": "C-008",
+      "customer_name": "サンプル商事H",
+      "subject": "注文 O-1024 の数量変更のお願い",
+      "status": "open"
+    },
+    {
+      "id": "Q-002",
+      "received_at": "2026-11-29T14:40:00+09:00",
+      "customer_id": "C-005",
+      "customer_name": "サンプル商事E",
+      "subject": "アルコール除菌液の追加注文について",
+      "status": "open"
+    },
+    {
+      "id": "Q-001",
+      "received_at": "2026-11-29T09:12:00+09:00",
+      "customer_id": "C-003",
+      "customer_name": "サンプル商事C",
+      "subject": "注文 O-1018 の納期について",
+      "status": "open"
+    }
+  ],
+  "total": 3,
+  "truncated": false
+}
+
+$ get_inquiry {"inquiry_id":"Q-001"}
+{
+  "id": "Q-001",
+  "received_at": "2026-11-29T09:12:00+09:00",
+  "customer_id": "C-003",
+  "customer_name": "サンプル商事C",
+  "subject": "注文 O-1018 の納期について",
+  "status": "open",
+  "from": "b***@example.com",
+  "body": "いつもお世話になっております。サンプル商事Cの担当者Cです。\n11月17日に発注した O-1018 は、いつ頃の出荷になりますでしょうか。\n店舗の在庫が少なくなってきたため、目安だけでも教えていただけると助かります。"
+}
+
+$ get_order {"order_id":"O-1018"}
+{
+  "id": "O-1018",
+  "customer_id": "C-003",
+  "customer_name": "サンプル商事C",
+  "ordered_at": "2026-11-17",
+  "status": "出荷準備中",
+  "planned_ship_date": "2026-12-02",
+  "line_count": 1,
+  "lines": [
+    {
+      "product_id": "P-013",
+      "quantity": 9,
+      "unit_price": 1500,
+      "product_name": "ハンドソープ 詰替 2L",
+      "unit": "本"
+    }
+  ]
+}
+
+$ save_reply_draft {"inquiry_id":"Q-001","subject":"Re: 注文 O-1018 の納期について","body":"(台本実行のための短い本文)"}
+ERROR denied: role "viewer" cannot call write tools
+

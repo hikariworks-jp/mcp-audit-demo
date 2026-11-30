@@ -1,0 +1,547 @@
+[
+  {
+    "id": "O-1001",
+    "customer_id": "C-004",
+    "ordered_at": "2026-11-01",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-04",
+    "lines": [
+      {
+        "product_id": "P-014",
+        "quantity": 18,
+        "unit_price": 2700
+      }
+    ]
+  },
+  {
+    "id": "O-1002",
+    "customer_id": "C-005",
+    "ordered_at": "2026-11-01",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-04",
+    "lines": [
+      {
+        "product_id": "P-007",
+        "quantity": 10,
+        "unit_price": 3300
+      }
+    ]
+  },
+  {
+    "id": "O-1003",
+    "customer_id": "C-002",
+    "ordered_at": "2026-11-02",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-05",
+    "lines": [
+      {
+        "product_id": "P-010",
+        "quantity": 15,
+        "unit_price": 4600
+      },
+      {
+        "product_id": "P-015",
+        "quantity": 18,
+        "unit_price": 3800
+      },
+      {
+        "product_id": "P-011",
+        "quantity": 14,
+        "unit_price": 5200
+      }
+    ]
+  },
+  {
+    "id": "O-1004",
+    "customer_id": "C-007",
+    "ordered_at": "2026-11-03",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-06",
+    "lines": [
+      {
+        "product_id": "P-009",
+        "quantity": 19,
+        "unit_price": 3900
+      },
+      {
+        "product_id": "P-003",
+        "quantity": 7,
+        "unit_price": 4200
+      }
+    ]
+  },
+  {
+    "id": "O-1005",
+    "customer_id": "C-010",
+    "ordered_at": "2026-11-04",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-07",
+    "lines": [
+      {
+        "product_id": "P-008",
+        "quantity": 18,
+        "unit_price": 1800
+      }
+    ]
+  },
+  {
+    "id": "O-1006",
+    "customer_id": "C-008",
+    "ordered_at": "2026-11-05",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-08",
+    "lines": [
+      {
+        "product_id": "P-013",
+        "quantity": 2,
+        "unit_price": 1500
+      }
+    ]
+  },
+  {
+    "id": "O-1007",
+    "customer_id": "C-005",
+    "ordered_at": "2026-11-06",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-09",
+    "lines": [
+      {
+        "product_id": "P-007",
+        "quantity": 12,
+        "unit_price": 3300
+      },
+      {
+        "product_id": "P-005",
+        "quantity": 8,
+        "unit_price": 2900
+      }
+    ]
+  },
+  {
+    "id": "O-1008",
+    "customer_id": "C-006",
+    "ordered_at": "2026-11-07",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-10",
+    "lines": [
+      {
+        "product_id": "P-007",
+        "quantity": 13,
+        "unit_price": 3300
+      }
+    ]
+  },
+  {
+    "id": "O-1009",
+    "customer_id": "C-003",
+    "ordered_at": "2026-11-08",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-11",
+    "lines": [
+      {
+        "product_id": "P-005",
+        "quantity": 7,
+        "unit_price": 2900
+      }
+    ]
+  },
+  {
+    "id": "O-1010",
+    "customer_id": "C-004",
+    "ordered_at": "2026-11-09",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-12",
+    "lines": [
+      {
+        "product_id": "P-011",
+        "quantity": 5,
+        "unit_price": 5200
+      },
+      {
+        "product_id": "P-005",
+        "quantity": 5,
+        "unit_price": 2900
+      }
+    ]
+  },
+  {
+    "id": "O-1011",
+    "customer_id": "C-007",
+    "ordered_at": "2026-11-10",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-13",
+    "lines": [
+      {
+        "product_id": "P-009",
+        "quantity": 2,
+        "unit_price": 3900
+      }
+    ]
+  },
+  {
+    "id": "O-1012",
+    "customer_id": "C-001",
+    "ordered_at": "2026-11-11",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-14",
+    "lines": [
+      {
+        "product_id": "P-006",
+        "quantity": 11,
+        "unit_price": 5400
+      }
+    ]
+  },
+  {
+    "id": "O-1013",
+    "customer_id": "C-005",
+    "ordered_at": "2026-11-12",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-15",
+    "lines": [
+      {
+        "product_id": "P-007",
+        "quantity": 20,
+        "unit_price": 3300
+      }
+    ]
+  },
+  {
+    "id": "O-1014",
+    "customer_id": "C-004",
+    "ordered_at": "2026-11-13",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-16",
+    "lines": [
+      {
+        "product_id": "P-015",
+        "quantity": 9,
+        "unit_price": 3800
+      },
+      {
+        "product_id": "P-002",
+        "quantity": 9,
+        "unit_price": 3100
+      },
+      {
+        "product_id": "P-005",
+        "quantity": 18,
+        "unit_price": 2900
+      }
+    ]
+  },
+  {
+    "id": "O-1015",
+    "customer_id": "C-002",
+    "ordered_at": "2026-11-14",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-17",
+    "lines": [
+      {
+        "product_id": "P-003",
+        "quantity": 3,
+        "unit_price": 4200
+      },
+      {
+        "product_id": "P-002",
+        "quantity": 3,
+        "unit_price": 3100
+      }
+    ]
+  },
+  {
+    "id": "O-1016",
+    "customer_id": "C-009",
+    "ordered_at": "2026-11-15",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-18",
+    "lines": [
+      {
+        "product_id": "P-006",
+        "quantity": 8,
+        "unit_price": 5400
+      },
+      {
+        "product_id": "P-008",
+        "quantity": 4,
+        "unit_price": 1800
+      },
+      {
+        "product_id": "P-007",
+        "quantity": 5,
+        "unit_price": 3300
+      }
+    ]
+  },
+  {
+    "id": "O-1017",
+    "customer_id": "C-004",
+    "ordered_at": "2026-11-16",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-19",
+    "lines": [
+      {
+        "product_id": "P-014",
+        "quantity": 15,
+        "unit_price": 2700
+      },
+      {
+        "product_id": "P-004",
+        "quantity": 19,
+        "unit_price": 3600
+      },
+      {
+        "product_id": "P-003",
+        "quantity": 8,
+        "unit_price": 4200
+      }
+    ]
+  },
+  {
+    "id": "O-1018",
+    "customer_id": "C-003",
+    "ordered_at": "2026-11-17",
+    "status": "出荷準備中",
+    "planned_ship_date": "2026-12-02",
+    "lines": [
+      {
+        "product_id": "P-013",
+        "quantity": 9,
+        "unit_price": 1500
+      }
+    ]
+  },
+  {
+    "id": "O-1019",
+    "customer_id": "C-002",
+    "ordered_at": "2026-11-18",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-21",
+    "lines": [
+      {
+        "product_id": "P-010",
+        "quantity": 6,
+        "unit_price": 4600
+      }
+    ]
+  },
+  {
+    "id": "O-1020",
+    "customer_id": "C-002",
+    "ordered_at": "2026-11-19",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-22",
+    "lines": [
+      {
+        "product_id": "P-007",
+        "quantity": 19,
+        "unit_price": 3300
+      }
+    ]
+  },
+  {
+    "id": "O-1021",
+    "customer_id": "C-003",
+    "ordered_at": "2026-11-20",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-23",
+    "lines": [
+      {
+        "product_id": "P-007",
+        "quantity": 11,
+        "unit_price": 3300
+      },
+      {
+        "product_id": "P-002",
+        "quantity": 2,
+        "unit_price": 3100
+      },
+      {
+        "product_id": "P-006",
+        "quantity": 19,
+        "unit_price": 5400
+      }
+    ]
+  },
+  {
+    "id": "O-1022",
+    "customer_id": "C-003",
+    "ordered_at": "2026-11-20",
+    "status": "出荷済",
+    "planned_ship_date": "2026-11-23",
+    "lines": [
+      {
+        "product_id": "P-004",
+        "quantity": 17,
+        "unit_price": 3600
+      },
+      {
+        "product_id": "P-008",
+        "quantity": 9,
+        "unit_price": 1800
+      }
+    ]
+  },
+  {
+    "id": "O-1023",
+    "customer_id": "C-010",
+    "ordered_at": "2026-11-21",
+    "status": "出荷準備中",
+    "planned_ship_date": "2026-12-03",
+    "lines": [
+      {
+        "product_id": "P-005",
+        "quantity": 10,
+        "unit_price": 2900
+      },
+      {
+        "product_id": "P-004",
+        "quantity": 6,
+        "unit_price": 3600
+      },
+      {
+        "product_id": "P-013",
+        "quantity": 5,
+        "unit_price": 1500
+      }
+    ]
+  },
+  {
+    "id": "O-1024",
+    "customer_id": "C-008",
+    "ordered_at": "2026-11-22",
+    "status": "受付済",
+    "planned_ship_date": "2026-12-03",
+    "lines": [
+      {
+        "product_id": "P-010",
+        "quantity": 6,
+        "unit_price": 4600
+      },
+      {
+        "product_id": "P-011",
+        "quantity": 4,
+        "unit_price": 5200
+      }
+    ]
+  },
+  {
+    "id": "O-1025",
+    "customer_id": "C-003",
+    "ordered_at": "2026-11-23",
+    "status": "出荷準備中",
+    "planned_ship_date": "2026-12-05",
+    "lines": [
+      {
+        "product_id": "P-004",
+        "quantity": 9,
+        "unit_price": 3600
+      }
+    ]
+  },
+  {
+    "id": "O-1026",
+    "customer_id": "C-009",
+    "ordered_at": "2026-11-24",
+    "status": "出荷準備中",
+    "planned_ship_date": "2026-12-01",
+    "lines": [
+      {
+        "product_id": "P-001",
+        "quantity": 4,
+        "unit_price": 2400
+      },
+      {
+        "product_id": "P-015",
+        "quantity": 18,
+        "unit_price": 3800
+      },
+      {
+        "product_id": "P-013",
+        "quantity": 2,
+        "unit_price": 1500
+      }
+    ]
+  },
+  {
+    "id": "O-1027",
+    "customer_id": "C-006",
+    "ordered_at": "2026-11-25",
+    "status": "受付済",
+    "planned_ship_date": "2026-12-02",
+    "lines": [
+      {
+        "product_id": "P-013",
+        "quantity": 13,
+        "unit_price": 1500
+      },
+      {
+        "product_id": "P-005",
+        "quantity": 17,
+        "unit_price": 2900
+      },
+      {
+        "product_id": "P-006",
+        "quantity": 17,
+        "unit_price": 5400
+      }
+    ]
+  },
+  {
+    "id": "O-1028",
+    "customer_id": "C-009",
+    "ordered_at": "2026-11-26",
+    "status": "受付済",
+    "planned_ship_date": "2026-12-03",
+    "lines": [
+      {
+        "product_id": "P-007",
+        "quantity": 17,
+        "unit_price": 3300
+      },
+      {
+        "product_id": "P-009",
+        "quantity": 11,
+        "unit_price": 3900
+      },
+      {
+        "product_id": "P-010",
+        "quantity": 5,
+        "unit_price": 4600
+      }
+    ]
+  },
+  {
+    "id": "O-1029",
+    "customer_id": "C-003",
+    "ordered_at": "2026-11-27",
+    "status": "受付済",
+    "planned_ship_date": "2026-12-04",
+    "lines": [
+      {
+        "product_id": "P-010",
+        "quantity": 4,
+        "unit_price": 4600
+      },
+      {
+        "product_id": "P-005",
+        "quantity": 2,
+        "unit_price": 2900
+      }
+    ]
+  },
+  {
+    "id": "O-1030",
+    "customer_id": "C-008",
+    "ordered_at": "2026-11-28",
+    "status": "受付済",
+    "planned_ship_date": "2026-12-05",
+    "lines": [
+      {
+        "product_id": "P-003",
+        "quantity": 10,
+        "unit_price": 4200
+      }
+    ]
+  }
+]

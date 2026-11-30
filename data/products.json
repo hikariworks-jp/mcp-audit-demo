@@ -1,0 +1,146 @@
+[
+  {
+    "id": "P-001",
+    "name": "業務用ペーパータオル 200枚×30袋",
+    "unit": "ケース",
+    "unit_price": 2400,
+    "on_hand": 120,
+    "reserved": 4,
+    "next_arrival": null
+  },
+  {
+    "id": "P-002",
+    "name": "ゴミ袋 45L 半透明 10枚×60冊",
+    "unit": "ケース",
+    "unit_price": 3100,
+    "on_hand": 64,
+    "reserved": 0,
+    "next_arrival": null
+  },
+  {
+    "id": "P-003",
+    "name": "使い捨て手袋 M 100枚×20箱",
+    "unit": "ケース",
+    "unit_price": 4200,
+    "on_hand": 38,
+    "reserved": 10,
+    "next_arrival": {
+      "date": "2026-12-05",
+      "quantity": 50
+    }
+  },
+  {
+    "id": "P-004",
+    "name": "紙コップ 205ml 50個×40袋",
+    "unit": "ケース",
+    "unit_price": 3600,
+    "on_hand": 90,
+    "reserved": 15,
+    "next_arrival": null
+  },
+  {
+    "id": "P-005",
+    "name": "割り箸 個包装 100膳×40袋",
+    "unit": "ケース",
+    "unit_price": 2900,
+    "on_hand": 75,
+    "reserved": 29,
+    "next_arrival": null
+  },
+  {
+    "id": "P-006",
+    "name": "食品用ラップ 30cm×50m 30本",
+    "unit": "ケース",
+    "unit_price": 5400,
+    "on_hand": 22,
+    "reserved": 17,
+    "next_arrival": null
+  },
+  {
+    "id": "P-007",
+    "name": "アルコール除菌液 5L",
+    "unit": "本",
+    "unit_price": 3300,
+    "on_hand": 25,
+    "reserved": 17,
+    "next_arrival": {
+      "date": "2026-12-08",
+      "quantity": 60
+    }
+  },
+  {
+    "id": "P-008",
+    "name": "台所用洗剤 4L",
+    "unit": "本",
+    "unit_price": 1800,
+    "on_hand": 140,
+    "reserved": 0,
+    "next_arrival": null
+  },
+  {
+    "id": "P-009",
+    "name": "キッチンペーパー 2ロール×24パック",
+    "unit": "ケース",
+    "unit_price": 3900,
+    "on_hand": 55,
+    "reserved": 11,
+    "next_arrival": null
+  },
+  {
+    "id": "P-010",
+    "name": "テイクアウト容器 小 50個×12袋",
+    "unit": "ケース",
+    "unit_price": 4600,
+    "on_hand": 30,
+    "reserved": 15,
+    "next_arrival": null
+  },
+  {
+    "id": "P-011",
+    "name": "テイクアウト容器 大 50個×10袋",
+    "unit": "ケース",
+    "unit_price": 5200,
+    "on_hand": 12,
+    "reserved": 4,
+    "next_arrival": {
+      "date": "2026-12-12",
+      "quantity": 40
+    }
+  },
+  {
+    "id": "P-012",
+    "name": "使い捨てマスク 50枚×40箱",
+    "unit": "ケース",
+    "unit_price": 6800,
+    "on_hand": 48,
+    "reserved": 0,
+    "next_arrival": null
+  },
+  {
+    "id": "P-013",
+    "name": "ハンドソープ 詰替 2L",
+    "unit": "本",
+    "unit_price": 1500,
+    "on_hand": 80,
+    "reserved": 29,
+    "next_arrival": null
+  },
+  {
+    "id": "P-014",
+    "name": "おしぼり 平型 100本×12袋",
+    "unit": "ケース",
+    "unit_price": 2700,
+    "on_hand": 66,
+    "reserved": 0,
+    "next_arrival": null
+  },
+  {
+    "id": "P-015",
+    "name": "トイレットペーパー シングル 60ロール",
+    "unit": "ケース",
+    "unit_price": 3800,
+    "on_hand": 100,
+    "reserved": 18,
+    "next_arrival": null
+  }
+]

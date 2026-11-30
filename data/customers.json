@@ -1,0 +1,72 @@
+[
+  {
+    "id": "C-001",
+    "name": "サンプル商事A",
+    "contact_name": "担当者A",
+    "email": "buyer-a@example.com",
+    "phone": "000-0000-0001"
+  },
+  {
+    "id": "C-002",
+    "name": "サンプル商事B",
+    "contact_name": "担当者B",
+    "email": "buyer-b@example.com",
+    "phone": "000-0000-0002"
+  },
+  {
+    "id": "C-003",
+    "name": "サンプル商事C",
+    "contact_name": "担当者C",
+    "email": "buyer-c@example.com",
+    "phone": "000-0000-0003"
+  },
+  {
+    "id": "C-004",
+    "name": "サンプル商事D",
+    "contact_name": "担当者D",
+    "email": "buyer-d@example.com",
+    "phone": "000-0000-0004"
+  },
+  {
+    "id": "C-005",
+    "name": "サンプル商事E",
+    "contact_name": "担当者E",
+    "email": "buyer-e@example.com",
+    "phone": "000-0000-0005"
+  },
+  {
+    "id": "C-006",
+    "name": "サンプル商事F",
+    "contact_name": "担当者F",
+    "email": "buyer-f@example.com",
+    "phone": "000-0000-0006"
+  },
+  {
+    "id": "C-007",
+    "name": "サンプル商事G",
+    "contact_name": "担当者G",
+    "email": "buyer-g@example.com",
+    "phone": "000-0000-0007"
+  },
+  {
+    "id": "C-008",
+    "name": "サンプル商事H",
+    "contact_name": "担当者H",
+    "email": "buyer-h@example.com",
+    "phone": "000-0000-0008"
+  },
+  {
+    "id": "C-009",
+    "name": "サンプル商事I",
+    "contact_name": "担当者I",
+    "email": "buyer-i@example.com",
+    "phone": "000-0000-0009"
+  },
+  {
+    "id": "C-010",
+    "name": "サンプル商事J",
+    "contact_name": "担当者J",
+    "email": "buyer-j@example.com",
+    "phone": "000-0000-0010"
+  }
+]
